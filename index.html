@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>احزر الشخصية من الرد 🎭</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <div class="theme-toggle">
+      <button id="themeButton">🌙 الوضع الليلي</button>
+    </div>
+
+    <h1>احزر الشخصية من الرد 🎭</h1>
+    <div class="score">النقاط: <span id="score">0</span></div>
+
+    <div class="chat-bubble" id="message">جاهز؟ 😎</div>
+
+    <div class="options">
+      <button class="option-btn" onclick="chooseOption(0)"></button>
+      <button class="option-btn" onclick="chooseOption(1)"></button>
+      <button class="option-btn" onclick="chooseOption(2)"></button>
+    </div>
+
+    <div class="next-btn">
+      <button id="nextButton" onclick="nextQuestion()">التالي ⏭️</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

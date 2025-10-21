@@ -1,0 +1,117 @@
+body {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  color: #fff;
+  font-family: "Cairo", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: 0.3s;
+}
+
+.game-container {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+  transition: 0.3s;
+}
+
+.chat-bubble {
+  background: #38bdf8;
+  color: #000;
+  padding: 15px;
+  border-radius: 15px;
+  margin: 25px 0;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.option-btn {
+  background: #334155;
+  border: none;
+  color: white;
+  padding: 10px;
+  margin: 8px;
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option-btn:hover {
+  background: #38bdf8;
+  color: #000;
+}
+
+.next-btn {
+  margin-top: 15px;
+}
+
+#nextButton {
+  background: #22c55e;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: none;
+}
+
+/* زر تبديل الثيم */
+.theme-toggle {
+  text-align: right;
+}
+
+#themeButton {
+  background: #475569;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#themeButton:hover {
+  background: #38bdf8;
+  color: #000;
+}
+
+/* الثيم الفاتح */
+.light-mode {
+  background: linear-gradient(135deg, #e2e8f0, #f8fafc);
+  color: #000;
+}
+
+.light-mode .game-container {
+  background: rgba(0, 0, 0, 0.05);
+  color: #000;
+}
+
+.light-mode .chat-bubble {
+  background: #e0f2fe;
+  color: #000;
+}
+
+.light-mode .option-btn {
+  background: #cbd5e1;
+  color: #000;
+}
+
+.light-mode .option-btn:hover {
+  background: #38bdf8;
+  color: #000;
+}
+
+.light-mode #nextButton {
+  background: #16a34a;
+}
+
+.light-mode #themeButton {
+  background: #64748b;
+  color: white;
+}
